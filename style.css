@@ -1,0 +1,324 @@
+/* ============================================
+   PORTFOLIO — CUSTOM STYLES
+   Aadila Asif | Software Engineering Student
+   ============================================ */
+
+
+/* --- Base Styles --- */
+body {
+    background-color: #1A1A2E;
+    color: #E8ECF4;
+}
+
+
+/* --- Custom Scrollbar --- */
+::-webkit-scrollbar {
+    width: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: #1A1A2E;
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(to bottom, #00D4FF, #818CF8);
+    border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(to bottom, #33E0FF, #A5B4FC);
+}
+
+
+/* --- Preloader --- */
+#preloader {
+    transition: opacity 0.7s ease, visibility 0.7s ease;
+}
+
+#preloader.done {
+    opacity: 0;
+    visibility: hidden;
+}
+
+@keyframes load {
+    0% { width: 0; }
+    100% { width: 100%; }
+}
+
+
+/* --- Floating Gradient Orbs --- */
+.orb {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(140px);
+    opacity: 0.06;
+    pointer-events: none;
+}
+
+.orb-1 {
+    width: 500px;
+    height: 500px;
+    background: #00D4FF;
+    top: -100px;
+    right: -100px;
+    animation: drift1 10s ease-in-out infinite;
+}
+
+.orb-2 {
+    width: 400px;
+    height: 400px;
+    background: #818CF8;
+    bottom: -50px;
+    left: -100px;
+    animation: drift2 12s ease-in-out infinite;
+}
+
+@keyframes drift1 {
+    0%, 100% { transform: translate(0, 0); }
+    50% { transform: translate(-40px, 30px); }
+}
+
+@keyframes drift2 {
+    0%, 100% { transform: translate(0, 0); }
+    50% { transform: translate(30px, -40px); }
+}
+
+
+/* --- Scroll Reveal Animation --- */
+.reveal {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1),
+                transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.d1 { transition-delay: 0.1s; }
+.d2 { transition-delay: 0.2s; }
+.d3 { transition-delay: 0.3s; }
+.d4 { transition-delay: 0.4s; }
+.d5 { transition-delay: 0.5s; }
+
+
+/* --- Hero Text Reveal --- */
+.text-reveal {
+    overflow: hidden;
+    display: inline-block;
+}
+
+.text-reveal-inner {
+    display: inline-block;
+    transform: translateY(110%);
+    transition: transform 0.9s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.text-reveal.active .text-reveal-inner {
+    transform: translateY(0);
+}
+
+
+/* --- Shimmer Gradient Animation --- */
+@keyframes shimmer {
+    0% { background-position: 0% center; }
+    100% { background-position: 200% center; }
+}
+
+
+/* --- Bento Card Hover --- */
+.bento-card {
+    transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1),
+                box-shadow 0.5s ease,
+                border-color 0.5s ease;
+}
+
+.bento-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.3);
+    border-color: rgba(0, 212, 255, 0.2);
+}
+
+
+/* --- Skill Bar Animation --- */
+.skill-bar {
+    width: 0%;
+    transition: width 1.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.skill-bar.go {
+    width: var(--w);
+}
+
+
+/* --- Avatar Ring --- */
+.avatar-ring {
+    background: conic-gradient(from 0deg, #00D4FF, #818CF8, #00D4FF);
+    padding: 3px;
+    border-radius: 50%;
+    animation: spin 6s linear infinite;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+
+/* --- Floating Badges --- */
+.float-badge {
+    animation: floatB 3s ease-in-out infinite;
+}
+
+@keyframes floatB {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-8px); }
+}
+
+
+/* --- Navigation Link Underline --- */
+.nav-link {
+    position: relative;
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: -4px;
+    left: 50%;
+    width: 0;
+    height: 2px;
+    background: linear-gradient(90deg, #00D4FF, #818CF8);
+    transition: width 0.3s ease, left 0.3s ease;
+    border-radius: 2px;
+}
+
+.nav-link:hover::after,
+.nav-link.active::after {
+    width: 100%;
+    left: 0;
+}
+
+.nav-link.active {
+    color: #F1F5F9;
+}
+
+
+/* --- Stat Numbers (Tabular) --- */
+.stat-num {
+    font-variant-numeric: tabular-nums;
+}
+
+
+/* --- Form Input Focus --- */
+input:focus,
+textarea:focus {
+    outline: none;
+    border-color: rgba(0, 212, 255, 0.5) !important;
+    box-shadow: 0 0 0 3px rgba(0, 212, 255, 0.1);
+}
+
+
+/* --- Selection Color --- */
+::selection {
+    background: rgba(0, 212, 255, 0.3);
+    color: #fff;
+}
+
+
+/* --- Mobile Menu Transition --- */
+#mobile-menu {
+    transition: opacity 0.3s ease;
+}
+
+
+/* --- Smooth Font Rendering --- */
+body {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+}
+
+p, span, label, a {
+    letter-spacing: 0.01em;
+}
+
+h1, h2, h3, h4 {
+    letter-spacing: -0.025em;
+}
+
+
+/* ============================================
+   PROJECT SECTION STYLES (Moved from inline)
+   ============================================ */
+
+/* --- Project Filter Tabs --- */
+.proj-tab { 
+    color: #64748B; 
+    background: transparent; 
+    border: 1px solid rgba(255,255,255,0.08); 
+}
+.proj-tab:hover { 
+    color: #CBD5E1; 
+    border-color: rgba(255,255,255,0.12); 
+}
+.proj-tab.active { 
+    color: #00D4FF; 
+    background: rgba(0,212,255,0.08); 
+    border-color: rgba(0,212,255,0.25); 
+}
+
+/* --- Project Symbol Animations --- */
+.symbol-pulse { animation: symPulse 2.5s ease-in-out infinite; }
+@keyframes symPulse { 
+    0%, 100% { transform: scale(1); opacity: 1; } 
+    50% { transform: scale(1.12); opacity: 0.8; } 
+}
+
+.symbol-float { animation: symFloat 3s ease-in-out infinite; }
+@keyframes symFloat { 
+    0%, 100% { transform: translateY(0); } 
+    50% { transform: translateY(-8px); } 
+}
+
+.symbol-spin { animation: symSpin 8s linear infinite; }
+@keyframes symSpin { 
+    to { transform: rotate(360deg); } 
+}
+
+.symbol-shake { animation: symShake 3.5s ease-in-out infinite; }
+@keyframes symShake { 
+    0%, 100% { transform: rotate(0deg); } 
+    20% { transform: rotate(-6deg); } 
+    40% { transform: rotate(6deg); } 
+    60% { transform: rotate(-4deg); } 
+    80% { transform: rotate(4deg); } 
+}
+
+.symbol-glow { animation: symGlow 2.5s ease-in-out infinite; }
+@keyframes symGlow { 
+    0%, 100% { box-shadow: 0 0 0 0 rgba(0,212,255,0); } 
+    50% { box-shadow: 0 0 24px 6px rgba(0,212,255,0.15); } 
+}
+
+/* --- Project Accordion --- */
+.project-details { 
+    max-height: 0; 
+    overflow: hidden; 
+    transition: max-height 0.5s cubic-bezier(0.16,1,0.3,1), opacity 0.4s ease; 
+    opacity: 0; 
+}
+.project-details.open { 
+    max-height: 300px; 
+    opacity: 1; 
+}
+.project-trigger.active-trigger { 
+    border-color: rgba(0,212,255,0.2) !important; 
+    background: rgba(34,34,58,0.8); 
+    border-bottom-left-radius: 0 !important; 
+    border-bottom-right-radius: 0 !important; 
+}
+.project-item.hidden-by-filter { 
+    display: none; 
+}

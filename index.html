@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aadila Asif — Software Engineering Student. Portfolio showcasing projects in web development, blockchain, cryptography, and IoT.">
+    <meta name="author" content="Aadila Asif">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Aadila Asif | Software Engineering Student">
+    <meta property="og:description" content="Portfolio showcasing projects in web development, blockchain, cryptography, and IoT.">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90' fill='%2300D4FF'>AA</text></svg>">
+
+    <title>Aadila Asif | Software Engineering Student</title>
+
+    <script src="https://unpkg.com/lucide@0.344.0"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif']
+                    },
+                    colors: {
+                        primary: '#00D4FF',
+                        secondary: '#818CF8',
+                        dark: '#1A1A2E',
+                        card: '#22223A',
+                        'card-hover': '#2A2A44'
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-dark font-sans antialiased overflow-x-hidden">
+
+    <a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[10001] focus:px-4 focus:py-2 focus:rounded-lg focus:bg-primary focus:text-dark focus:font-bold focus:text-sm">Skip to content</a>
+
+    <!-- ==================== PRELOADER ==================== -->
+    <div id="preloader" class="fixed inset-0 z-[10000] bg-dark flex flex-col items-center justify-center transition-all duration-700" aria-hidden="true">
+        <div class="text-5xl font-extrabold text-primary animate-pulse">AA</div>
+        <div class="w-36 h-[2px] bg-white/5 mt-6 rounded-full overflow-hidden">
+            <div class="h-full bg-gradient-to-r from-primary to-secondary rounded-full animate-[load_1.8s_ease-in-out_forwards]"></div>
+        </div>
+    </div>
+
+    <!-- ==================== NAVIGATION ==================== -->
+    <header id="navbar" class="fixed top-0 w-full z-50 transition-all duration-500" role="banner">
+        <nav class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center" aria-label="Main navigation">
+            <a href="#hero" class="text-2xl font-extrabold text-primary tracking-tight" aria-label="Aadila Asif — Home">AA</a>
+
+            <ul class="hidden lg:flex items-center gap-7 text-sm font-semibold text-slate-400" role="list">
+                <li><a href="#about" class="nav-link hover:text-white transition-colors relative">About</a></li>
+                <li><a href="#skills" class="nav-link hover:text-white transition-colors relative">Skills</a></li>
+                <li><a href="#experience" class="nav-link hover:text-white transition-colors relative">Experience</a></li>
+                <li><a href="#projects" class="nav-link hover:text-white transition-colors relative">Projects</a></li>
+                <li>
+                    <a href="#contact" class="ml-2 px-5 py-2 rounded-full bg-white/5 border border-white/10 text-sm text-slate-300 hover:bg-white/10 hover:border-primary/30 transition-all duration-300">
+                        Let's Talk
+                    </a>
+                </li>
+            </ul>
+
+            <button id="menu-btn" class="lg:hidden text-slate-300 focus:outline-none w-10 h-10 flex items-center justify-center rounded-lg hover:bg-white/5 transition" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-menu">
+                <i data-lucide="menu" class="w-5 h-5" id="menu-icon"></i>
+            </button>
+        </nav>
+
+        <div id="mobile-menu" class="lg:hidden fixed inset-0 bg-dark/98 backdrop-blur-xl z-40 flex flex-col items-center justify-center gap-8 opacity-0 pointer-events-none transition-opacity duration-300" role="dialog" aria-label="Mobile navigation" aria-hidden="true">
+            <a href="#about" class="mobile-link text-2xl font-light text-slate-300 hover:text-white transition-colors">About</a>
+            <a href="#skills" class="mobile-link text-2xl font-light text-slate-300 hover:text-white transition-colors">Skills</a>
+            <a href="#experience" class="mobile-link text-2xl font-light text-slate-300 hover:text-white transition-colors">Experience</a>
+            <a href="#projects" class="mobile-link text-2xl font-light text-slate-300 hover:text-white transition-colors">Projects</a>
+            <a href="#contact" class="mobile-link text-2xl font-light text-slate-300 hover:text-white transition-colors">Contact</a>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <!-- ==================== HERO ==================== -->
+        <section id="hero" class="relative min-h-screen flex items-center overflow-hidden" aria-label="Introduction">
+            <div class="orb orb-1" aria-hidden="true"></div>
+            <div class="orb orb-2" aria-hidden="true"></div>
+            <div class="absolute inset-0 bg-[linear-gradient(rgba(255,255,255,.018)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,.018)_1px,transparent_1px)] bg-[size:60px_60px]" aria-hidden="true"></div>
+
+            <div class="relative z-10 max-w-7xl mx-auto px-6 py-32 w-full">
+                <div class="grid lg:grid-cols-2 gap-16 items-center">
+                    <div>
+                        <h1 class="text-6xl md:text-7xl lg:text-8xl font-serif font-bold tracking-tight leading-[1.05] mb-8">
+                            <span class="text-reveal"><span class="text-reveal-inner">Hi, I'm</span></span><br>
+                            <span class="text-reveal d1"><span class="text-reveal-inner bg-gradient-to-r from-primary via-secondary to-primary bg-clip-text text-transparent bg-[length:200%_auto] animate-[shimmer_4s_linear_infinite]">Aadila Asif</span></span>
+                        </h1>
+
+                        <p class="reveal d2 text-xl text-slate-400 font-light leading-relaxed max-w-lg mb-10">
+                            A Software Engineering student eager to learn by doing — building projects across web development, cryptography, and blockchain to understand how real systems work from the ground up.
+                        </p>
+
+                        <div class="reveal d3 flex flex-wrap gap-4">
+                            <a href="#projects" class="inline-flex items-center gap-2 px-8 py-4 rounded-full bg-white text-dark text-sm font-bold hover:bg-slate-100 transition-colors">
+                                <span>View My Work</span>
+                                <i data-lucide="arrow-down" class="w-4 h-4"></i>
+                            </a>
+                            <a href="#contact" class="inline-flex items-center gap-2 px-8 py-4 rounded-full border border-white/10 text-sm font-semibold text-slate-300 hover:bg-white/5 hover:border-white/20 transition-all">
+                                <span>Get In Touch</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="reveal d2 hidden lg:flex justify-center items-center relative" aria-hidden="true">
+                        <div class="relative">
+                            <div class="absolute -inset-12 rounded-full border border-white/[.04] animate-[spin_25s_linear_infinite]"></div>
+                            <div class="absolute -inset-20 rounded-full border border-dashed border-white/[.05] animate-[spin_35s_linear_infinite_reverse]"></div>
+                            <div class="float-badge absolute -top-4 -right-8 px-4 py-2 rounded-2xl bg-card/90 border border-white/[.08] backdrop-blur-sm text-xs font-semibold flex items-center gap-2">
+                                <span class="w-2 h-2 rounded-full bg-primary"></span> MERN Stack
+                            </div>
+                            <div class="float-badge absolute -bottom-2 -left-10 px-4 py-2 rounded-2xl bg-card/90 border border-white/[.08] backdrop-blur-sm text-xs font-semibold flex items-center gap-2" style="animation-delay:1s">
+                                <span class="w-2 h-2 rounded-full bg-secondary"></span> Blockchain
+                            </div>
+                            <div class="float-badge absolute top-1/2 -right-16 px-4 py-2 rounded-2xl bg-card/90 border border-white/[.08] backdrop-blur-sm text-xs font-semibold flex items-center gap-2" style="animation-delay:1.5s">
+                                <span class="w-2 h-2 rounded-full bg-emerald-400"></span> Security
+                            </div>
+                            <div class="avatar-ring">
+                                <div class="w-64 h-64 rounded-full bg-dark flex items-center justify-center">
+                                    <span class="text-7xl font-serif font-bold bg-gradient-to-br from-primary to-secondary bg-clip-text text-transparent">A</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 reveal d5" aria-hidden="true">
+                <span class="text-[10px] uppercase tracking-[.2em] text-slate-600">Scroll</span>
+                <div class="w-5 h-8 rounded-full border border-slate-600 flex justify-center pt-1.5">
+                    <div class="w-1 h-2 rounded-full bg-slate-500 animate-bounce"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== DIVIDER ==================== -->
+        <div class="relative py-1 border-t border-white/[.06]" aria-hidden="true">
+            <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 px-4 py-1.5 rounded-full bg-dark border border-white/[.08]">
+                <span class="text-[10px] uppercase tracking-[.25em] text-slate-500 font-medium">Build · Learn · Repeat</span>
+            </div>
+        </div>
+
+        <!-- ==================== ABOUT ==================== -->
+        <section id="about" class="py-28 lg:py-36" aria-label="About me">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="grid lg:grid-cols-12 gap-16">
+                    <div class="lg:col-span-4 reveal">
+                        <span class="text-xs font-bold tracking-[.2em] uppercase text-primary">01 — About</span>
+                        <h2 class="text-4xl md:text-5xl font-serif font-bold tracking-tight mt-4">Who I am</h2>
+                    </div>
+                    <div class="lg:col-span-8">
+                        <div class="reveal d1 space-y-5 text-slate-400 font-light leading-relaxed text-lg">
+                            <p>I'm a dedicated Software Engineering student with a passion for building innovative solutions. My journey in tech is driven by curiosity and a desire to create meaningful impact.</p>
+                            <p>I don't have professional experience yet, but I am always eager to learn new technologies and have a willingness to go beyond coursework to build functional, real-world projects.</p>
+                        </div>
+                        <div class="reveal d2 grid grid-cols-3 gap-8 mt-10 pt-10 border-t border-white/[.06]">
+                            <div>
+                                <div class="text-4xl font-extrabold text-white stat-num" data-target="9">0</div>
+                                <div class="text-xs text-slate-500 mt-1.5 uppercase tracking-wider font-semibold">Projects</div>
+                            </div>
+                            <div>
+                                <div class="text-4xl font-extrabold text-white stat-num" data-target="15">0</div>
+                                <div class="text-xs text-slate-500 mt-1.5 uppercase tracking-wider font-semibold">Technologies</div>
+                            </div>
+                            <div>
+                                <div class="text-4xl font-extrabold text-white stat-num" data-target="5">0</div>
+                                <div class="text-xs text-slate-500 mt-1.5 uppercase tracking-wider font-semibold">Domains</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SKILLS ==================== -->
+        <section id="skills" class="py-28 lg:py-36 border-t border-white/[.06]" aria-label="Skills">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="reveal text-center mb-16">
+                    <span class="text-xs font-bold tracking-[.2em] uppercase text-primary">02 — Skills</span>
+                    <h2 class="text-4xl md:text-5xl font-serif font-bold tracking-tight mt-4">What I've Learned So Far</h2>
+                    <p class="text-slate-500 mt-4 max-w-md mx-auto font-light text-sm">Gained through coursework, self-study, and project work — all at a student level.</p>
+                </div>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
+                    <!-- Web Dev -->
+                    <article class="bento-card lg:col-span-2 p-8 rounded-3xl bg-card/60 border border-white/[.08] reveal">
+                        <div class="flex items-center gap-3 mb-7"><div class="w-11 h-11 rounded-xl bg-primary/10 flex items-center justify-center"><i data-lucide="globe" class="w-5 h-5 text-primary"></i></div><div><h3 class="font-bold text-xl">Web Development</h3><p class="text-xs text-slate-500 mt-0.5 font-medium">MERN Stack — Primary Focus</p></div></div>
+                        <div class="space-y-5">
+                            <div><div class="flex justify-between text-sm mb-2"><span class="text-slate-200 font-medium">HTML5 / CSS3</span><span class="text-slate-500 font-medium">Comfortable</span></div><div class="h-2 rounded-full bg-white/5"><div class="skill-bar h-full rounded-full bg-gradient-to-r from-primary to-cyan-300" style="--w:88%"></div></div></div>
+                            <div><div class="flex justify-between text-sm mb-2"><span class="text-slate-200 font-medium">JavaScript</span><span class="text-slate-500 font-medium">Intermediate</span></div><div class="h-2 rounded-full bg-white/5"><div class="skill-bar h-full rounded-full bg-gradient-to-r from-yellow-500 to-yellow-300" style="--w:75%"></div></div></div>
+                            <div><div class="flex justify-between text-sm mb-2"><span class="text-slate-200 font-medium">React.js</span><span class="text-slate-500 font-medium">Intermediate</span></div><div class="h-2 rounded-full bg-white/5"><div class="skill-bar h-full rounded-full bg-gradient-to-r from-secondary to-indigo-300" style="--w:70%"></div></div></div>
+                            <div><div class="flex justify-between text-sm mb-2"><span class="text-slate-200 font-medium">Node.js / Express.js</span><span class="text-slate-500 font-medium">Learning</span></div><div class="h-2 rounded-full bg-white/5"><div class="skill-bar h-full rounded-full bg-gradient-to-r from-emerald-500 to-emerald-300" style="--w:60%"></div></div></div>
+                            <div><div class="flex justify-between text-sm mb-2"><span class="text-slate-200 font-medium">MongoDB</span><span class="text-slate-500 font-medium">Learning</span></div><div class="h-2 rounded-full bg-white/5"><div class="skill-bar h-full rounded-full bg-gradient-to-r from-green-600 to-green-400" style="--w:58%"></div></div></div>
+                        </div>
+                    </article>
+                    <!-- Programming -->
+                    <article class="bento-card p-8 rounded-3xl bg-card/60 border border-white/[.08] reveal d1">
+                        <div class="flex items-center gap-3 mb-6"><div class="w-11 h-11 rounded-xl bg-orange-500/10 flex items-center justify-center"><i data-lucide="terminal" class="w-5 h-5 text-orange-400"></i></div><div><h3 class="font-bold text-xl">Programming</h3><p class="text-xs text-slate-500 mt-0.5 font-medium">Coursework level</p></div></div>
+                        <div class="space-y-3">
+                            <div class="flex items-center justify-between px-3.5 py-2.5 rounded-xl bg-white/[.03] border border-white/[.06]"><span class="text-sm text-slate-200 font-medium">C++</span><span class="text-[10px] uppercase tracking-wider text-slate-500 bg-white/[.05] px-2 py-0.5 rounded-full font-semibold">Coursework</span></div>
+                            <div class="flex items-center justify-between px-3.5 py-2.5 rounded-xl bg-white/[.03] border border-white/[.06]"><span class="text-sm text-slate-200 font-medium">Java</span><span class="text-[10px] uppercase tracking-wider text-slate-500 bg-white/[.05] px-2 py-0.5 rounded-full font-semibold">Projects</span></div>
+                            <div class="flex items-center justify-between px-3.5 py-2.5 rounded-xl bg-white/[.03] border border-white/[.06]"><span class="text-sm text-slate-200 font-medium">OOP / DSA</span><span class="text-[10px] uppercase tracking-wider text-slate-500 bg-white/[.05] px-2 py-0.5 rounded-full font-semibold">Coursework</span></div>
+                        </div>
+                    </article>
+                    <!-- Info Security -->
+                    <article class="bento-card p-8 rounded-3xl bg-card/60 border border-white/[.08] reveal d2">
+                        <div class="flex items-center gap-3 mb-6"><div class="w-11 h-11 rounded-xl bg-red-500/10 flex items-center justify-center"><i data-lucide="shield-check" class="w-5 h-5 text-red-400"></i></div><div><h3 class="font-bold text-xl">Info Security</h3><p class="text-xs text-slate-500 mt-0.5 font-medium">Basic level</p></div></div>
+                        <div class="space-y-3">
+                            <div class="flex items-center justify-between px-3.5 py-2.5 rounded-xl bg-white/[.03] border border-white/[.06]"><span class="text-sm text-slate-200 font-medium">Security Fundamentals</span><span class="text-[10px] uppercase tracking-wider text-amber-400/70 bg-amber-400/[.06] px-2 py-0.5 rounded-full font-semibold">Basic</span></div>
+                            <div class="flex items-center justify-between px-3.5 py-2.5 rounded-xl bg-white/[.03] border border-white/[.06]"><span class="text-sm text-slate-200 font-medium">Cryptography Basics</span><span class="text-[10px] uppercase tracking-wider text-amber-400/70 bg-amber-400/[.06] px-2 py-0.5 rounded-full font-semibold">Basic</span></div>
+                            <div class="flex items-center justify-between px-3.5 py-2.5 rounded-xl bg-white/[.03] border border-white/[.06]"><span class="text-sm text-slate-200 font-medium">Secure Practices</span><span class="text-[10px] uppercase tracking-wider text-amber-400/70 bg-amber-400/[.06] px-2 py-0.5 rounded-full font-semibold">Basic</span></div>
+                        </div>
+                    </article>
+                    <!-- OS & Networks -->
+                    <article class="bento-card p-8 rounded-3xl bg-card/60 border border-white/[.08] reveal d2">
+                        <div class="flex items-center gap-3 mb-6"><div class="w-11 h-11 rounded-xl bg-amber-500/10 flex items-center justify-center"><i data-lucide="network" class="w-5 h-5 text-amber-400"></i></div><div><h3 class="font-bold text-xl">OS & Networks</h3><p class="text-xs text-slate-500 mt-0.5 font-medium">Basic level</p></div></div>
+                        <div class="space-y-3">
+                            <div class="flex items-center justify-between px-3.5 py-2.5 rounded-xl bg-white/[.03] border border-white/[.06]"><span class="text-sm text-slate-200 font-medium">Process & Memory Mgmt</span><span class="text-[10px] uppercase tracking-wider text-amber-400/70 bg-amber-400/[.06] px-2 py-0.5 rounded-full font-semibold">Basic</span></div>
+                            <div class="flex items-center justify-between px-3.5 py-2.5 rounded-xl bg-white/[.03] border border-white/[.06]"><span class="text-sm text-slate-200 font-medium">Wireshark</span><span class="text-[10px] uppercase tracking-wider text-amber-400/70 bg-amber-400/[.06] px-2 py-0.5 rounded-full font-semibold">Basic</span></div>
+                            <div class="flex items-center justify-between px-3.5 py-2.5 rounded-xl bg-white/[.03] border border-white/[.06]"><span class="text-sm text-slate-200 font-medium">Cisco Packet Tracer</span><span class="text-[10px] uppercase tracking-wider text-amber-400/70 bg-amber-400/[.06] px-2 py-0.5 rounded-full font-semibold">Basic</span></div>
+                            <div class="flex items-center justify-between px-3.5 py-2.5 rounded-xl bg-white/[.03] border border-white/[.06]"><span class="text-sm text-slate-200 font-medium">Kali Linux</span><span class="text-[10px] uppercase tracking-wider text-amber-400/70 bg-amber-400/[.06] px-2 py-0.5 rounded-full font-semibold">Basic</span></div>
+                        </div>
+                    </article>
+                    <!-- Databases -->
+                    <article class="bento-card p-8 rounded-3xl bg-card/60 border border-white/[.08] reveal d3">
+                        <div class="flex items-center gap-3 mb-6"><div class="w-11 h-11 rounded-xl bg-green-500/10 flex items-center justify-center"><i data-lucide="database" class="w-5 h-5 text-green-400"></i></div><div><h3 class="font-bold text-xl">Databases</h3><p class="text-xs text-slate-500 mt-0.5 font-medium">Student level</p></div></div>
+                        <div class="space-y-3">
+                            <div class="flex items-center justify-between px-3.5 py-2.5 rounded-xl bg-white/[.03] border border-white/[.06]"><span class="text-sm text-slate-200 font-medium">MongoDB</span><span class="text-[10px] uppercase tracking-wider text-slate-500 bg-white/[.05] px-2 py-0.5 rounded-full font-semibold">Projects</span></div>
+                            <div class="flex items-center justify-between px-3.5 py-2.5 rounded-xl bg-white/[.03] border border-white/[.06]"><span class="text-sm text-slate-200 font-medium">SQL</span><span class="text-[10px] uppercase tracking-wider text-amber-400/70 bg-amber-400/[.06] px-2 py-0.5 rounded-full font-semibold">Beginner</span></div>
+                        </div>
+                    </article>
+                    <!-- Tools & Soft Skills -->
+                    <article class="bento-card p-8 rounded-3xl bg-card/60 border border-white/[.08] reveal d3">
+                        <div class="flex items-center gap-3 mb-6"><div class="w-11 h-11 rounded-xl bg-secondary/10 flex items-center justify-center"><i data-lucide="wrench" class="w-5 h-5 text-secondary"></i></div><div><h3 class="font-bold text-xl">Tools & Soft Skills</h3><p class="text-xs text-slate-500 mt-0.5 font-medium">Everyday use</p></div></div>
+                        <div class="space-y-3">
+                            <div class="flex items-center justify-between px-3.5 py-2.5 rounded-xl bg-white/[.03] border border-white/[.06]"><span class="text-sm text-slate-200 font-medium">Git / GitHub</span><span class="text-[10px] uppercase tracking-wider text-amber-400/70 bg-amber-400/[.06] px-2 py-0.5 rounded-full font-semibold">Basic</span></div>
+                            <div class="flex items-center justify-between px-3.5 py-2.5 rounded-xl bg-white/[.03] border border-white/[.06]"><span class="text-sm text-slate-200 font-medium">VS Code</span><span class="text-[10px] uppercase tracking-wider text-slate-500 bg-white/[.05] px-2 py-0.5 rounded-full font-semibold">Intermediate</span></div>
+                            <div class="flex items-center justify-between px-3.5 py-2.5 rounded-xl bg-white/[.03] border border-white/[.06]"><span class="text-sm text-slate-200 font-medium">Figma</span><span class="text-[10px] uppercase tracking-wider text-slate-500 bg-white/[.05] px-2 py-0.5 rounded-full font-semibold">Basic</span></div>
+                            <div class="mt-4 pt-4 border-t border-white/[.06]">
+                                <p class="text-[10px] uppercase tracking-wider text-slate-500 mb-2.5 font-bold">Soft Skills</p>
+                                <div class="flex flex-wrap gap-2">
+                                    <span class="px-3 py-1.5 rounded-lg bg-white/[.03] border border-white/[.06] text-xs text-slate-300 font-medium">Problem-Solving</span>
+                                    <span class="px-3 py-1.5 rounded-lg bg-white/[.03] border border-white/[.06] text-xs text-slate-300 font-medium">Teamwork</span>
+                                    <span class="px-3 py-1.5 rounded-lg bg-white/[.03] border border-white/[.06] text-xs text-slate-300 font-medium">Communication</span>
+                                    <span class="px-3 py-1.5 rounded-lg bg-white/[.03] border border-white/[.06] text-xs text-slate-300 font-medium">Time Mgmt</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== EXPERIENCE & ACHIEVEMENTS ==================== -->
+        <section id="experience" class="py-28 lg:py-36 border-t border-white/[.06]" aria-label="Experience and Achievements">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="grid lg:grid-cols-2 gap-20">
+                    
+                    <!-- Academic Experience -->
+                    <div>
+                        <div class="reveal mb-12">
+                            <span class="text-xs font-bold tracking-[.2em] uppercase text-primary">03 — Experience</span>
+                            <h2 class="text-4xl md:text-5xl font-serif font-bold tracking-tight mt-4">Academic Journey</h2>
+                            <p class="text-slate-500 mt-4 font-light text-sm leading-relaxed">My path has been hands-on, project-driven, and exploratory across multiple domains through university coursework.</p>
+                        </div>
+
+                        <div class="relative border-l border-white/[.08] pl-8 space-y-12">
+                            <div class="reveal relative">
+                                <div class="absolute -left-[41px] top-1 w-3 h-3 rounded-full bg-primary border-4 border-dark"></div>
+                                <div class="flex items-center gap-3 mb-2"><span class="text-xs font-bold text-slate-500 bg-white/[.04] px-2.5 py-1 rounded-full">Ongoing</span></div>
+                                <h3 class="text-xl font-bold text-slate-100">Software Engineering Student</h3>
+                                <p class="text-sm text-secondary font-semibold mt-1">University Degree</p>
+                                <p class="text-sm text-slate-400 font-light leading-relaxed mt-3">Focusing on core CS fundamentals, OOP, DSA, and system design. Actively applying classroom concepts to collaborative full-stack and blockchain projects.</p>
+                            </div>
+
+                            <div class="reveal d1 relative">
+                                <div class="absolute -left-[41px] top-1 w-3 h-3 rounded-full bg-secondary border-4 border-dark"></div>
+                                <div class="flex items-center gap-3 mb-2"><span class="text-xs font-bold text-slate-500 bg-white/[.04] px-2.5 py-1 rounded-full">Coursework</span></div>
+                                <h3 class="text-xl font-bold text-slate-100">Object-Oriented Analysis & Design</h3>
+                                <p class="text-sm text-secondary font-semibold mt-1">OOAD / Software Engineering Lab</p>
+                                <p class="text-sm text-slate-400 font-light leading-relaxed mt-3">Designed system architectures using UML, applied design patterns, and built structural models for applications like Design-Zone (3D Interior App).</p>
+                            </div>
+
+                            <div class="reveal d2 relative">
+                                <div class="absolute -left-[41px] top-1 w-3 h-3 rounded-full bg-emerald-400 border-4 border-dark"></div>
+                                <div class="flex items-center gap-3 mb-2"><span class="text-xs font-bold text-slate-500 bg-white/[.04] px-2.5 py-1 rounded-full">Coursework</span></div>
+                                <h3 class="text-xl font-bold text-slate-100">Cryptography & Security Study</h3>
+                                <p class="text-sm text-secondary font-semibold mt-1">C++ / Algorithms</p>
+                                <p class="text-sm text-slate-400 font-light leading-relaxed mt-3">Ventured into classical cryptography through coursework, implementing various cipher concepts in C++ and designing custom algorithmic logic.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Achievements -->
+                    <div>
+                        <div class="reveal mb-12">
+                            <span class="text-xs font-bold tracking-[.2em] uppercase text-primary">04 — Achievements</span>
+                            <h2 class="text-4xl md:text-5xl font-serif font-bold tracking-tight mt-4">Key Milestones</h2>
+                            <!-- FIXED: Reframed to focus on learning and group collaboration -->
+                            <p class="text-slate-500 mt-4 font-light text-sm leading-relaxed">Measuring progress not just by shipping code, but by the complexity of problems tackled and the understanding gained through teamwork.</p>
+                        </div>
+
+                        <div class="space-y-5">
+                            <article class="reveal bento-card p-6 rounded-2xl bg-card/60 border border-white/[.08] flex gap-5 items-start">
+                                <div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center shrink-0"><i data-lucide="layers" class="w-5 h-5 text-primary"></i></div>
+                                <div>
+                                    <h3 class="font-bold text-lg text-slate-100">Cross-Domain Academic Practice</h3>
+                                    <p class="text-sm text-slate-400 font-light leading-relaxed mt-1">Collaborated on 9 university projects spanning 5 distinct domains: Web Dev, AI, Blockchain, Cryptography, and IoT, gaining exposure to varied architectures.</p>
+                                </div>
+                            </article>
+
+                            <article class="reveal d1 bento-card p-6 rounded-2xl bg-card/60 border border-white/[.08] flex gap-5 items-start">
+                                <div class="w-12 h-12 rounded-xl bg-secondary/10 flex items-center justify-center shrink-0"><i data-lucide="lock" class="w-5 h-5 text-secondary"></i></div>
+                                <div>
+                                    <h3 class="font-bold text-lg text-slate-100">Cryptography Practical Application</h3>
+                                    <p class="text-sm text-slate-400 font-light leading-relaxed mt-1">Translated theoretical cipher concepts into working C++ code, implementing and testing multiple algorithms (Caesar, Vigenère, Playfair) and custom logic.</p>
+                                </div>
+                            </article>
+
+                            <article class="reveal d2 bento-card p-6 rounded-2xl bg-card/60 border border-white/[.08] flex gap-5 items-start">
+                                <div class="w-12 h-12 rounded-xl bg-emerald-500/10 flex items-center justify-center shrink-0"><i data-lucide="git-branch" class="w-5 h-5 text-emerald-400"></i></div>
+                                <div>
+                                    <h3 class="font-bold text-lg text-slate-100">Full-Stack MERN Exposure</h3>
+                                    <p class="text-sm text-slate-400 font-light leading-relaxed mt-1">Developed an understanding of how to structure and connect React frontends with Node/Express backends and MongoDB databases through team projects.</p>
+                                </div>
+                            </article>
+
+                            <article class="reveal d3 bento-card p-6 rounded-2xl bg-card/60 border border-white/[.08] flex gap-5 items-start">
+                                <div class="w-12 h-12 rounded-xl bg-purple-500/10 flex items-center justify-center shrink-0"><i data-lucide="link" class="w-5 h-5 text-purple-400"></i></div>
+                                <div>
+                                    <h3 class="font-bold text-lg text-slate-100">Blockchain Conceptualization</h3>
+                                    <p class="text-sm text-slate-400 font-light leading-relaxed mt-1">Explored the intersection of web development and decentralized systems by conceptualizing and designing a Blockchain-based FIR tracking system.</p>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== PROJECTS ==================== -->
+        <section id="projects" class="py-28 lg:py-36 border-t border-white/[.06]" aria-label="Projects">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="reveal text-center mb-6">
+                    <span class="text-xs font-bold tracking-[.2em] uppercase text-primary">05 — Projects</span>
+                    <p class="text-slate-300 font-light mt-4 max-w-lg mx-auto text-lg">Each project pushed me into a new domain  click any one to see what came out of it.</p>
+                </div>
+                
+                <p class="reveal d1 text-center text-xs text-slate-600 mb-10 max-w-xl mx-auto">
+                    Note: These projects were completed as part of my university coursework through team collaboration.
+                </p>
+
+                <div class="reveal d1 flex flex-wrap items-center justify-center gap-3 mb-12" role="tablist" aria-label="Filter projects">
+                    <button class="proj-tab active px-5 py-2.5 rounded-full text-sm font-bold transition-all duration-300 cursor-pointer" data-filter="all" role="tab" aria-selected="true">All</button>
+                    <button class="proj-tab px-5 py-2.5 rounded-full text-sm font-bold transition-all duration-300 cursor-pointer" data-filter="web" role="tab" aria-selected="false">Web Dev</button>
+                    <button class="proj-tab px-5 py-2.5 rounded-full text-sm font-bold transition-all duration-300 cursor-pointer" data-filter="ai-blockchain" role="tab" aria-selected="false">AI & Blockchain</button>
+                    <button class="proj-tab px-5 py-2.5 rounded-full text-sm font-bold transition-all duration-300 cursor-pointer" data-filter="security" role="tab" aria-selected="false">Security</button>
+                    <button class="proj-tab px-5 py-2.5 rounded-full text-sm font-bold transition-all duration-300 cursor-pointer" data-filter="systems" role="tab" aria-selected="false">Systems & IoT</button>
+                </div>
+
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-5" id="project-grid" role="tabpanel">
+                    <!-- Rasoi's AI -->
+                    <article class="project-item reveal" data-category="ai-blockchain">
+                        <button class="project-trigger w-full py-14 px-6 rounded-3xl bg-card/60 border border-white/[.08] text-center cursor-pointer transition-all duration-300 hover:border-white/[.15]" aria-expanded="false">
+                            <div class="inline-flex items-center justify-center w-16 h-16 rounded-2xl bg-orange-500/10 mb-5 symbol-pulse"><i data-lucide="brain" class="w-7 h-7 text-orange-400"></i></div>
+                            <h3 class="text-lg font-bold text-slate-100">Rasoi's AI</h3>
+                            <p class="text-xs text-slate-500 mt-1.5 font-semibold">AI + Desktop</p>
+                        </button>
+                        <div class="project-details"><div class="pt-5 pb-7 px-7"><p class="text-sm text-slate-400 font-light leading-relaxed mb-5">AI-powered recipe desktop app generating personalized cooking suggestions based on user preferences and available ingredients.</p><div class="flex flex-wrap gap-2"><span class="px-2.5 py-1 rounded-lg bg-white/[.04] text-xs text-slate-300 font-medium">Java</span><span class="px-2.5 py-1 rounded-lg bg-white/[.04] text-xs text-slate-300 font-medium">ACP</span><span class="px-2.5 py-1 rounded-lg bg-white/[.04] text-xs text-slate-300 font-medium">Desktop</span></div></div></div>
+                    </article>
+
+                    <!-- MEDI-Link -->
+                    <article class="project-item reveal d1" data-category="web">
+                        <button class="project-trigger w-full py-14 px-6 rounded-3xl bg-card/60 border border-white/[.08] text-center cursor-pointer transition-all duration-300 hover:border-white/[.15]" aria-expanded="false">
+                            <div class="inline-flex items-center justify-center w-16 h-16 rounded-2xl bg-emerald-500/10 mb-5 symbol-pulse"><i data-lucide="heart-pulse" class="w-7 h-7 text-emerald-400"></i></div>
+                            <h3 class="text-lg font-bold text-slate-100">MEDI-Link</h3>
+                            <p class="text-xs text-slate-500 mt-1.5 font-semibold">Web + HCI</p>
+                        </button>
+                        <div class="project-details"><div class="pt-5 pb-7 px-7"><p class="text-sm text-slate-400 font-light leading-relaxed mb-5">Medicine donation web platform with Figma prototypes, designed with accessibility in mind and safe donation workflows.</p><div class="flex flex-wrap gap-2"><span class="px-2.5 py-1 rounded-lg bg-white/[.04] text-xs text-slate-300 font-medium">React</span><span class="px-2.5 py-1 rounded-lg bg-white/[.04] text-xs text-slate-300 font-medium">Node.js</span><span class="px-2.5 py-1 rounded-lg bg-white/[.04] text-xs text-slate-300 font-medium">MongoDB</span><span class="px-2.5 py-1 rounded-lg bg-white/[.04] text-xs text-slate-300 font-medium">Figma</span></div></div></div>
+                    </article>
+
+                    <!-- Blockchain FIR -->
+                    <article class="project-item reveal d2" data-category="ai-blockchain">
+                        <button class="project-trigger w-full py-14 px-6 rounded-3xl bg-card/60 border border-white/[.08] text-center cursor-pointer transition-all duration-300 hover:border-white/[.15]" aria-expanded="false">
+                            <div class="inline-flex items-center justify-center w-16 h-16 rounded-2xl bg-purple-500/10 mb-5 symbol-spin"><i data-lucide="link" class="w-7 h-7 text-purple-400"></i></div>
+                            <h3 class="text-lg font-bold text-slate-100">Blockchain FIR System</h3>
+                            <p class="text-xs text-slate-500 mt-1.5 font-semibold">Blockchain</p>
+                        </button>
+                        <div class="project-details"><div class="pt-5 pb-7 px-7"><p class="text-sm text-slate-400 font-light leading-relaxed mb-5">Decentralized FIR registration and tracking using blockchain for tamper-proof records and transparent handling.</p><div class="flex flex-wrap gap-2"><span class="px-2.5 py-1 rounded-lg bg-white/[.04] text-xs text-slate-300 font-medium">MERN</span><span class="px-2.5 py-1 rounded-lg bg-white/[.04] text-xs text-slate-300 font-medium">Blockchain</span><span class="px-2.5 py-1 rounded-lg bg-white/[.04] text-xs text-slate-300 font-medium">Smart Contracts</span></div></div></div>
+                    </article>
+
+                    <!-- Design-Zone -->
+                    <article class="project-item reveal" data-category="systems">
+                        <button class="project-trigger w-full py-14 px-6 rounded-3xl bg-card/60 border border-white/[.08] text-center cursor-pointer transition-all duration-300 hover:border-white/[.15]" aria-expanded="false">
+                            <div class="inline-flex items-center justify-center w-16 h-16 rounded-2xl bg-rose-500/10 mb-5 symbol-float"><i data-lucide="home" class="w-7 h-7 text-rose-400"></i></div>
+                            <h3 class="text-lg font-bold text-slate-100">Design-Zone</h3>
+                            <p class="text-xs text-slate-500 mt-1.5 font-semibold">App Design</p>
+                        </button>
+                        <div class="project-details"><div class="pt-5 pb-7 px-7"><p class="text-sm text-slate-400 font-light leading-relaxed mb-5">Interior designing app with 3D personalized design suggestions. Currently in development using OOAD principles.</p><div class="flex flex-wrap gap-2"><span class="px-2.5 py-1 rounded-lg bg-white/[.04] text-xs text-slate-300 font-medium">Java</span><span class="px-2.5 py-1 rounded-lg bg-white/[.04] text-xs text-slate-300 font-medium">OOAD</span><span class="px-2.5 py-1 rounded-lg bg-white/[.04] text-xs text-slate-300 font-medium">3D Design</span></div></div></div>
+                    </article>
+
+                    <!-- Encryption Tool -->
+                    <article class="project-item reveal d1" data-category="security">
+                        <button class="project-trigger w-full py-14 px-6 rounded-3xl bg-card/60 border border-white/[.08] text-center cursor-pointer transition-all duration-300 hover:border-white/[.15]" aria-expanded="false">
+                            <div class="inline-flex items-center justify-center w-16 h-16 rounded-2xl bg-slate-500/10 mb-5 symbol-shake"><i data-lucide="lock" class="w-7 h-7 text-slate-400"></i></div>
+                            <h3 class="text-lg font-bold text-slate-100">Encryption/Decryption Tool</h3>
+                            <p class="text-xs text-slate-500 mt-1.5 font-semibold">Cryptography</p>
+                        </button>
+                        <div class="project-details"><div class="pt-5 pb-7 px-7"><p class="text-sm text-slate-400 font-light leading-relaxed mb-5">CLI tool implementing 11+ classical ciphers including Caesar, Vigenère, Playfair, and transposition methods.</p><div class="flex flex-wrap gap-2"><span class="px-2.5 py-1 rounded-lg bg-white/[.04] text-xs text-slate-300 font-medium">C++</span><span class="px-2.5 py-1 rounded-lg bg-white/[.04] text-xs text-slate-300 font-medium">Cryptography</span><span class="px-2.5 py-1 rounded-lg bg-white/[.04] text-xs text-slate-300 font-medium">CLI</span></div></div></div>
+                    </article>
+
+                    <!-- TETRA CRYPT -->
+                    <article class="project-item reveal d2" data-category="security">
+                        <button class="project-trigger w-full py-14 px-6 rounded-3xl bg-card/60 border border-white/[.08] text-center cursor-pointer transition-all duration-300 hover:border-white/[.15]" aria-expanded="false">
+                            <div class="inline-flex items-center justify-center w-16 h-16 rounded-2xl bg-cyan-500/10 mb-5 symbol-glow"><i data-lucide="key-round" class="w-7 h-7 text-cyan-400"></i></div>
+                            <h3 class="text-lg font-bold text-slate-100">TETRA CRYPT</h3>
+                            <p class="text-xs text-slate-500 mt-1.5 font-semibold">Custom Algo</p>
+                        </button>
+                        <div class="project-details"><div class="pt-5 pb-7 px-7"><p class="text-sm text-slate-400 font-light leading-relaxed mb-5">Custom encryption/decryption algorithm built from scratch with a clean frontend interface.</p><div class="flex flex-wrap gap-2"><span class="px-2.5 py-1 rounded-lg bg-white/[.04] text-xs text-slate-300 font-medium">Custom Algorithm</span><span class="px-2.5 py-1 rounded-lg bg-white/[.04] text-xs text-slate-300 font-medium">Frontend</span></div></div></div>
+                    </article>
+
+                    <!-- NexaWear -->
+                    <article class="project-item reveal d1" data-category="web">
+                        <button class="project-trigger w-full py-14 px-6 rounded-3xl bg-card/60 border border-white/[.08] text-center cursor-pointer transition-all duration-300 hover:border-white/[.15]" aria-expanded="false">
+                            <div class="inline-flex items-center justify-center w-16 h-16 rounded-2xl bg-secondary/10 mb-5 symbol-float"><i data-lucide="shopping-bag" class="w-7 h-7 text-secondary"></i></div>
+                            <h3 class="text-lg font-bold text-slate-100">NexaWear</h3>
+                            <p class="text-xs text-slate-500 mt-1.5 font-semibold">E-Commerce</p>
+                        </button>
+                        <div class="project-details"><div class="pt-5 pb-7 px-7"><p class="text-sm text-slate-400 font-light leading-relaxed mb-5">Full-stack e-commerce clothing store with product browsing, user authentication, cart management, and complete shopping experience.</p><div class="flex flex-wrap gap-2"><span class="px-2.5 py-1 rounded-lg bg-white/[.04] text-xs text-slate-300 font-medium">React</span><span class="px-2.5 py-1 rounded-lg bg-white/[.04] text-xs text-slate-300 font-medium">Node.js</span><span class="px-2.5 py-1 rounded-lg bg-white/[.04] text-xs text-slate-300 font-medium">Express.js</span><span class="px-2.5 py-1 rounded-lg bg-white/[.04] text-xs text-slate-300 font-medium">MongoDB</span></div></div></div>
+                    </article>
+
+                    <!-- Smart Shopping Cart -->
+                    <article class="project-item reveal d2" data-category="systems">
+                        <button class="project-trigger w-full py-14 px-6 rounded-3xl bg-card/60 border border-white/[.08] text-center cursor-pointer transition-all duration-300 hover:border-white/[.15]" aria-expanded="false">
+                            <div class="inline-flex items-center justify-center w-16 h-16 rounded-2xl bg-teal-500/10 mb-5 symbol-glow"><i data-lucide="shopping-cart" class="w-7 h-7 text-teal-400"></i></div>
+                            <h3 class="text-lg font-bold text-slate-100">Smart Shopping Cart</h3>
+                            <p class="text-xs text-slate-500 mt-1.5 font-semibold">IoT + DLD</p>
+                        </button>
+                        <div class="project-details"><div class="pt-5 pb-7 px-7"><p class="text-sm text-slate-400 font-light leading-relaxed mb-5">Designed a smart cart system with Fritzing-based circuit diagrams, bridging hardware concepts with practical IoT application.</p><div class="flex flex-wrap gap-2"><span class="px-2.5 py-1 rounded-lg bg-white/[.04] text-xs text-slate-300 font-medium">IoT</span><span class="px-2.5 py-1 rounded-lg bg-white/[.04] text-xs text-slate-300 font-medium">DLD</span><span class="px-2.5 py-1 rounded-lg bg-white/[.04] text-xs text-slate-300 font-medium">Fritzing</span></div></div></div>
+                    </article>
+
+                    <!-- Library Management System -->
+                    <article class="project-item reveal" data-category="systems">
+                        <button class="project-trigger w-full py-14 px-6 rounded-3xl bg-card/60 border border-white/[.08] text-center cursor-pointer transition-all duration-300 hover:border-white/[.15]" aria-expanded="false">
+                            <div class="inline-flex items-center justify-center w-16 h-16 rounded-2xl bg-blue-500/10 mb-5 symbol-pulse"><i data-lucide="library" class="w-7 h-7 text-blue-400"></i></div>
+                            <h3 class="text-lg font-bold text-slate-100">Library Management System</h3>
+                            <p class="text-xs text-slate-500 mt-1.5 font-semibold">C++ & OOP</p>
+                        </button>
+                        <div class="project-details"><div class="pt-5 pb-7 px-7"><p class="text-sm text-slate-400 font-light leading-relaxed mb-5">Focused on modular design, secure file handling, and core OOP principles to build a clean library management system. Console based only.</p><div class="flex flex-wrap gap-2"><span class="px-2.5 py-1 rounded-lg bg-white/[.04] text-xs text-slate-300 font-medium">C++</span><span class="px-2.5 py-1 rounded-lg bg-white/[.04] text-xs text-slate-300 font-medium">OOP</span><span class="px-2.5 py-1 rounded-lg bg-white/[.04] text-xs text-slate-300 font-medium">File I/O</span></div></div></div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== CAREER ASPIRATIONS ==================== -->
+        <section id="aspirations" class="py-28 lg:py-36 border-t border-white/[.06] relative overflow-hidden" aria-label="Career Aspirations">
+            <div class="orb" style="width:500px;height:500px;background:#818CF8;top:-150px;left:-150px;filter:blur(140px);opacity:.05;animation:drift2 12s ease-in-out infinite" aria-hidden="true"></div>
+            
+            <div class="max-w-7xl mx-auto px-6 relative z-10">
+                <div class="reveal text-center mb-16">
+                    <span class="text-xs font-bold tracking-[.2em] uppercase text-primary">06 — Aspirations</span>
+                    <h2 class="text-4xl md:text-5xl font-serif font-bold tracking-tight mt-4">Where I'm Headed</h2>
+                    <p class="text-slate-500 mt-4 max-w-2xl mx-auto font-light text-sm">I am at the beginning of my career, but I have a clear direction. I want to bridge the gap between traditional web development and emerging decentralized technologies.</p>
+                </div>
+
+                <div class="grid md:grid-cols-3 gap-6">
+                    <article class="reveal bento-card p-8 rounded-3xl bg-card/60 border border-white/[.08] text-center">
+                        <div class="w-14 h-14 rounded-2xl bg-primary/10 flex items-center justify-center mx-auto mb-6"><i data-lucide="rocket" class="w-6 h-6 text-primary"></i></div>
+                        <span class="text-[10px] uppercase tracking-[.2em] text-primary font-bold">Short-Term</span>
+                        <h3 class="text-xl font-bold mt-2 mb-3 text-slate-100">Secure a Strong Internship</h3>
+                        <p class="text-sm text-slate-400 font-light leading-relaxed">Apply my MERN stack knowledge in a real production environment. Learn professional codebases, agile workflows, and collaborative development under experienced mentors.</p>
+                    </article>
+
+                    <article class="reveal d1 bento-card p-8 rounded-3xl bg-card/60 border border-white/[.08] text-center md:-translate-y-4">
+                        <div class="w-14 h-14 rounded-2xl bg-secondary/10 flex items-center justify-center mx-auto mb-6"><i data-lucide="blocks" class="w-6 h-6 text-secondary"></i></div>
+                        <span class="text-[10px] uppercase tracking-[.2em] text-secondary font-bold">Mid-Term</span>
+                        <h3 class="text-xl font-bold mt-2 mb-3 text-slate-100">Master Secure Web3 Dev</h3>
+                        <p class="text-sm text-slate-400 font-light leading-relaxed">Combine my backend security knowledge with blockchain basics to build decentralized applications (dApps) that are not just functional, but secure and scalable.</p>
+                    </article>
+
+                    <article class="reveal d2 bento-card p-8 rounded-3xl bg-card/60 border border-white/[.08] text-center">
+                        <div class="w-14 h-14 rounded-2xl bg-emerald-500/10 flex items-center justify-center mx-auto mb-6"><i data-lucide="shield" class="w-6 h-6 text-emerald-400"></i></div>
+                        <span class="text-[10px] uppercase tracking-[.2em] text-emerald-400 font-bold">Long-Term</span>
+                        <h3 class="text-xl font-bold mt-2 mb-3 text-slate-100">Become a Security-Focused Engineer</h3>
+                        <p class="text-sm text-slate-400 font-light leading-relaxed">Evolve into a Full-Stack Engineer who specializes in system vulnerabilities, building robust architectures where security is integrated from day one, not bolted on at the end.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== CONTACT ==================== -->
+        <section id="contact" class="py-28 lg:py-36 border-t border-white/[.06] relative overflow-hidden" aria-label="Contact">
+            <div class="orb" style="width:400px;height:400px;background:#00D4FF;bottom:-100px;right:-100px;filter:blur(150px);opacity:.04;animation:drift1 10s ease-in-out infinite" aria-hidden="true"></div>
+            <div class="max-w-7xl mx-auto px-6 relative z-10">
+                <div class="max-w-3xl mx-auto text-center">
+                    <div class="reveal">
+                        <span class="text-xs font-bold tracking-[.2em] uppercase text-primary">07 — Contact</span>
+                        <h2 class="text-4xl md:text-5xl font-serif font-bold tracking-tight mt-4 mb-6">Let's connect</h2>
+                        <p class="text-slate-400 font-light text-lg leading-relaxed mb-12">Whether it's an internship opportunity, a project idea, or just a conversation about tech — I'd love to hear from you.</p>
+                    </div>
+
+                    <form id="contact-form" class="reveal d1 space-y-5 text-left" novalidate>
+                        <div class="grid sm:grid-cols-2 gap-5">
+                            <div>
+                                <label for="contact-name" class="text-xs uppercase tracking-wider text-slate-500 mb-2 block font-semibold">Name</label>
+                                <input type="text" id="contact-name" name="name" required placeholder="Your name" class="w-full px-5 py-3.5 rounded-2xl bg-card/50 border border-white/[.08] text-sm text-white placeholder-slate-500 focus:outline-none focus:border-primary/40 focus:bg-card/80 transition-all duration-300">
+                            </div>
+                            <div>
+                                <label for="contact-email" class="text-xs uppercase tracking-wider text-slate-500 mb-2 block font-semibold">Email</label>
+                                <input type="email" id="contact-email" name="email" required placeholder="you@example.com" class="w-full px-5 py-3.5 rounded-2xl bg-card/50 border border-white/[.08] text-sm text-white placeholder-slate-500 focus:outline-none focus:border-primary/40 focus:bg-card/80 transition-all duration-300">
+                            </div>
+                        </div>
+                        <div>
+                            <label for="contact-subject" class="text-xs uppercase tracking-wider text-slate-500 mb-2 block font-semibold">Subject</label>
+                            <input type="text" id="contact-subject" name="subject" placeholder="Internship Inquiry" class="w-full px-5 py-3.5 rounded-2xl bg-card/50 border border-white/[.08] text-sm text-white placeholder-slate-500 focus:outline-none focus:border-primary/40 focus:bg-card/80 transition-all duration-300">
+                        </div>
+                        <div>
+                            <label for="contact-message" class="text-xs uppercase tracking-wider text-slate-500 mb-2 block font-semibold">Message</label>
+                            <textarea rows="5" id="contact-message" name="message" required placeholder="Tell me about the opportunity or project..." class="w-full px-5 py-3.5 rounded-2xl bg-card/50 border border-white/[.08] text-sm text-white placeholder-slate-500 focus:outline-none focus:border-primary/40 focus:bg-card/80 transition-all duration-300 resize-none"></textarea>
+                        </div>
+                        <div class="text-center pt-3">
+                            <button type="submit" class="inline-flex items-center gap-2.5 px-8 py-4 rounded-full bg-white text-dark text-sm font-bold hover:bg-slate-100 transition-colors shadow-lg shadow-white/10">
+                                <span>Send Message</span>
+                                <i data-lucide="send" class="w-4 h-4"></i>
+                            </button>
+                        </div>
+                        <p id="form-success" class="hidden text-center text-emerald-400 text-sm font-semibold" role="status">✓ Message sent successfully! I'll get back to you soon.</p>
+                        <p id="form-error" class="hidden text-center text-red-400 text-sm font-semibold" role="alert">Please fill in all required fields correctly.</p>
+                    </form>
+
+                    <div class="reveal d2 mt-16 pt-12 border-t border-white/[.06]">
+    <p class="text-xs uppercase tracking-wider text-slate-500 mb-6 font-bold"> email</p>
+    <div class="flex items-center justify-center">
+        <a href="mailto:chaadila73@gmail.com" class="w-12 h-12 rounded-2xl bg-card/50 border border-white/[.08] flex items-center justify-center text-slate-400 hover:text-white hover:border-primary/30 hover:bg-card transition-all duration-300" aria-label="Send email">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+        </a>
+    </div>
+</div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="py-8 border-t border-white/[.06]" role="contentinfo">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <p class="text-sm text-slate-500 font-medium">Aadila Asif. Built with curiosity & clean code.</p>
+            <a href="#hero" class="group flex items-center gap-2 text-sm text-slate-500 hover:text-white transition-colors font-medium">
+                <span>Back to top</span>
+                <i data-lucide="arrow-up" class="w-4 h-4 group-hover:-translate-y-0.5 transition-transform"></i>
+            </a>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
